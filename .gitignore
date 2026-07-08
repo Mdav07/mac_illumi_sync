@@ -1,0 +1,12 @@
+# Python Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Proprietary App Files
+illumi.xapk
+illumi_extracted/
+illumi_source/
+
+# macOS System Files
+.DS_Store
